@@ -91,10 +91,7 @@ const personJsonLd = {
     postalCode: "470002",
     addressCountry: "IN",
   },
-  sameAs: [
-    "https://github.com/chandra_patel",
-    "https://linkedin.com/in/chandra_patel",
-  ],
+  sameAs: ["https://github.com/i5hekhar", "https://linkedin.com/in/i5hekhar"],
   knowsAbout: [
     "Go",
     "Distributed Systems",
