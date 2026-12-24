@@ -1,7 +1,7 @@
 export const resumeData = {
   name: "Chandrashekhar Patel",
   title: "Senior GoLang Engineer | Distributed Systems & Cloud Infrastructure",
-  location: "Madhapur, Hyderabad, India 500081",
+  location: "Sagar, India 470002",
   phone: "+91 7879553208",
   email: "computershekhar@gmail.com",
   github: "https://github.com/i5hekhar",
@@ -55,7 +55,7 @@ export const resumeData = {
     {
       role: "Senior GoLang Engineer",
       company: "Publicis Sapient",
-      location: "Nioda, India",
+      location: "Noida, India",
       period: "June 2025 – Present",
       highlights: [
         "Architect and build high-throughput, fault-tolerant Go microservices and inference gateways supporting scalable enterprise AI and healthcare platforms.",

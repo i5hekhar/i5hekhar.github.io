@@ -87,7 +87,7 @@ export default function Portfolio() {
             className="flex items-center gap-2 font-mono text-sm font-semibold text-cyan-400"
           >
             <Terminal className="h-4 w-4" />
-            <span>chandra_patel.go</span>
+            <span>i5hekhar.github.io</span>
           </a>
           <nav className="flex items-center gap-5 text-sm text-slate-400">
             <a
