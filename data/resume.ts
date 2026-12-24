@@ -42,8 +42,14 @@ export const resumeData = {
       category: "Cloud & DevOps",
       items: ["AWS", "GCP", "Azure", "Kubernetes", "Git", "Jenkins"],
     },
-    { category: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB"] },
-    { category: "Frontend", items: ["React", "Next.js", "Angular 8+"] },
+    {
+      category: "Databases",
+      items: ["PostgreSQL", "MySQL", "MongoDB"],
+    },
+    {
+      category: "Frontend",
+      items: ["React", "Next.js", "Angular 8+"],
+    },
   ],
   experience: [
     {
