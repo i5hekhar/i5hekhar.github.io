@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 
 const siteUrl = "https://i5hekhar.github.io";
+const gtmId = "GTM-PZ6FVVCH";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -11,18 +13,24 @@ export const metadata: Metadata = {
     template: "%s | Chandrashekhar Patel",
   },
   description:
-    "Senior GoLang Engineer at Publicis Sapient with 7+ years of experience in distributed systems, Apache Kafka, Kubernetes, multi-cloud (AWS, GCP, Azure), and AI/LLM infrastructure.",
+    "Senior GoLang Engineer at Optum with 7+ years of experience in distributed systems, Apache Kafka, vLLM, Triton, RAG pipelines, GPU scheduling, OpenTelemetry, and Kubernetes.",
   keywords: [
     "Chandrashekhar Patel",
     "Senior GoLang Engineer",
     "Go Developer",
     "Distributed Systems",
     "Apache Kafka",
+    "vLLM",
+    "Triton",
+    "RAG Pipelines",
+    "GPU Scheduling",
+    "OpenTelemetry",
     "Kubernetes",
     "Publicis Sapient",
-    "AI Infrastructure",
-    "LLM Platform",
-    "Sagar",
+    "Optum",
+    "Resume",
+    "Portfolio",
+    "Sagar, India",
   ],
   authors: [{ name: "Chandrashekhar Patel", url: siteUrl }],
   creator: "Chandrashekhar Patel",
@@ -39,7 +47,7 @@ export const metadata: Metadata = {
       "Distributed systems, event-driven Kafka pipelines, Kubernetes, and AI infrastructure engineering.",
     images: [
       {
-        url: "/og-image.png", // Add a 1200x630 image in public/og-image.png
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Chandrashekhar Patel — Senior GoLang Engineer",
@@ -83,18 +91,23 @@ const personJsonLd = {
     postalCode: "470002",
     addressCountry: "IN",
   },
-  sameAs: ["https://github.com/i5hekhar", "https://linkedin.com/in/i5hekhar"],
+  sameAs: [
+    "https://github.com/chandra_patel",
+    "https://linkedin.com/in/chandra_patel",
+  ],
   knowsAbout: [
     "Go",
     "Distributed Systems",
     "Apache Kafka",
-    "RabbitMQ",
+    "vLLM",
+    "Triton Inference Server",
+    "RAG Pipelines",
+    "GPU Scheduling",
+    "OpenTelemetry",
     "Kubernetes",
     "AWS",
     "GCP",
     "Azure",
-    "PostgreSQL",
-    "OpenTelemetry",
   ],
 };
 
@@ -104,6 +117,30 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+
+        {/* Google Tag Manager & dataLayer init */}
+        <Script
+          id="gtm-script"
+          strategy="afterInteractive"
+          src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
